@@ -6,8 +6,15 @@ import Explore from './pages/Explore'
 import './App.css'
 
 function App() {
-  const [theme, setTheme] = useState('scientific')
   const [page, setPage] = useState('home')
+  const [theme, setTheme] = useState(() => {
+  const savedTheme = localStorage.getItem('physix-theme')
+
+  return ['light', 'dark', 'scientific'].includes(savedTheme)
+    ? savedTheme
+    : 'scientific'
+  })
+  
 
   useEffect(() => {
     document.documentElement.setAttribute(

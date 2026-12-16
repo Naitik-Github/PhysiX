@@ -1,6 +1,6 @@
 
 import { ArrowUpRight, MoveRight, Zap } from 'lucide-react'
-import ForcesVisual from '../components/ForcesVisual'
+import ForcesVisual from '../components/home/ForcesVisual'
 
 function Home({ setPage }) {
   return (

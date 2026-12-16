@@ -350,3 +350,51 @@ button.topic-card:hover {
     transform: none;
   }
 }
+
+/* Cart simulation */
+
+.cart-visual {
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin: 24px 0;
+}
+
+.cart-visual svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Simulation playback controls */
+
+.simulation-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 22px;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.secondary-button:hover {
+  background: var(--background);
+  border-color: var(--muted);
+}
+
+input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

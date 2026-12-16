@@ -1,6 +1,6 @@
 
 import { ArrowLeft } from 'lucide-react'
-import ForceCalculator from '../ForceCalculator'
+import ForceCalculator from '../simulations/forces/ForceCalculator'
 
 function Explore({ setPage }) {
   return (

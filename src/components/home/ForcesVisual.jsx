@@ -122,9 +122,9 @@ function ForcesVisual() {
       </svg>
 
       <div className="visual-equation">
-        <h2>F = ma</h2>
-        <p>20 N = 5 kg × 4 m/s²</p>
-      </div>
+        <h2>ΣF = ma</h2>
+        <p>ΣF = 20 N = 5 kg × 4 m/s²</p>
+        </div>
     </div>
   )
 }

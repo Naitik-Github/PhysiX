@@ -1,0 +1,41 @@
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+}
+
+h1 {
+  color: #38bdf8;
+  font-size: 80px;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 28px;
+}
+
+p {
+  color: #94a3b8;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+button {
+  background-color: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 14px 24px;
+  margin: 8px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #2dd4bf;
+}
